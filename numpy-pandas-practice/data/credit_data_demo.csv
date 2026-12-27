@@ -1,0 +1,13 @@
+Age,Gender,Job,Housing,Saving accounts,Checking account,Credit amount,Duration,Purpose,Risk
+19,female,0,rent,little,little,1000,6,education,good
+25,male,1,own,moderate,moderate,2000,12,car,bad
+29,female,2,rent,,little,3000,24,radio/TV,good
+30,male,2,own,rich,rich,4000,12,car,good
+35,female,1,rent,little,moderate,5000,18,furniture/equipment,bad
+40,male,3,own,quite rich,rich,6000,24,business,good
+41,female,2,own,moderate,little,7000,30,car,bad
+50,male,0,free,little,,8000,36,repairs,bad
+55,female,3,own,rich,rich,9000,48,business,good
+56,male,2,own,moderate,moderate,10000,24,education,good
+62,female,1,rent,,,11000,36,vacation/others,bad
+70,male,3,own,quite rich,moderate,12000,48,car,good
